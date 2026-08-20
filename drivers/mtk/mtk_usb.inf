@@ -1,0 +1,120 @@
+; mtk_usb.inf - MediaTek USB VCOM Driver
+; Untuk mode Preloader / Download / BootROM
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=Ports
+ClassGuid={4d36e978-e325-11ce-bfc1-08002be10318}
+Provider=%ProviderName%
+CatalogFile=mtk_usb.cat
+DriverVer=03/15/2023,3.2.1.0
+
+[Manufacturer]
+%ProviderName%=MTKDevice,NTx86,NTamd64
+
+[MTKDevice.NTx86]
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_0003
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2000
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2001
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2005
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2006
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2007
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2008
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2010
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2011
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2012
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2013
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_201D
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_201E
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2020
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2021
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2022
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2030
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2031
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2032
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2033
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2034
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2035
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2040
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2041
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2042
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2043
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2044
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2045
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2046
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2047
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2048
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2049
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204A
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204B
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204C
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204D
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204E
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204F
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2050
+
+[MTKDevice.NTamd64]
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_0003
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2000
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2001
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2005
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2006
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2007
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2008
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2010
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2011
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2012
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2013
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_201D
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_201E
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2020
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2021
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2022
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2030
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2031
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2032
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2033
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2034
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2035
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2040
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2041
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2042
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2043
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2044
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2045
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2046
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2047
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2048
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2049
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204A
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204B
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204C
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204D
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204E
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_204F
+%MTKDeviceDesc%=MTKInst, USB\VID_0E8D&PID_2050
+
+[MTKInst]
+AddReg=MTKInst.AddReg
+CopyFiles=FakeModemCopyFileSection
+
+[MTKInst.AddReg]
+HKR,,DevLoader,,*ntkern
+HKR,,NTMPDriver,,mtk_usb.sys
+HKR,,EnumPropPages32,,"MsPorts.dll,SerialPortPropPageProvider"
+
+[DestinationDirs]
+FakeModemCopyFileSection=12
+
+[FakeModemCopyFileSection]
+mtk_usb.sys,,,0x00004000
+
+[SourceDisksFiles]
+mtk_usb.sys=1
+
+[SourceDisksNames]
+1="MediaTek USB Driver Disk",,,
+
+[Strings]
+ProviderName="MediaTek Inc."
+MTKDeviceDesc="MediaTek USB VCOM (Preloader)"

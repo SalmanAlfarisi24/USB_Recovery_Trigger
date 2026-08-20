@@ -1,0 +1,72 @@
+; qcser.inf - Qualcomm HS-USB QDLoader 9008 Driver
+; Untuk mode EDL (Emergency Download) dan Diagnostic
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=Ports
+ClassGuid={4d36e978-e325-11ce-bfc1-08002be10318}
+Provider=%ProviderName%
+CatalogFile=qcser.cat
+DriverVer=06/21/2023,2.1.0.5
+
+[Manufacturer]
+%ProviderName%=QCDevice,NTx86,NTamd64
+
+[QCDevice.NTx86]
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9008
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9006
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_900E
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_901D
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_901E
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9025
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9024
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9033
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9036
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9048
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_904C
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90DB
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90DD
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90E0
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90E8
+
+[QCDevice.NTamd64]
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9008
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9006
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_900E
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_901D
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_901E
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9025
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9024
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9033
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9036
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_9048
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_904C
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90DB
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90DD
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90E0
+%QCDeviceDesc%=QCInst, USB\VID_05C6&PID_90E8
+
+[QCInst]
+AddReg=QCInst.AddReg
+CopyFiles=FakeModemCopyFileSection
+
+[QCInst.AddReg]
+HKR,,DevLoader,,*ntkern
+HKR,,NTMPDriver,,qcser.sys
+HKR,,EnumPropPages32,,"MsPorts.dll,SerialPortPropPageProvider"
+
+[DestinationDirs]
+FakeModemCopyFileSection=12
+
+[FakeModemCopyFileSection]
+qcser.sys,,,0x00004000 ; COPYFLG_IN_USE_RENAME
+
+[SourceDisksFiles]
+qcser.sys=1
+
+[SourceDisksNames]
+1="Qualcomm USB Driver Disk",,,
+
+[Strings]
+ProviderName="Qualcomm Incorporated"
+QCDeviceDesc="Qualcomm HS-USB QDLoader 9008"

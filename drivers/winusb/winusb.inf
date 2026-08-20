@@ -1,0 +1,61 @@
+; winusb.inf - WinUSB Driver (Generic USB Driver)
+; Untuk libusb compatibility dan akses raw USB
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=USBDevice
+ClassGuid={745A17A0-74D3-11D0-B6FE-00A0C90F57DA}
+Provider=%ProviderName%
+CatalogFile=winusb.cat
+DriverVer=06/21/2023,10.0.22621.1
+
+[Manufacturer]
+%ProviderName%=WinUSBDevice,NTx86,NTamd64
+
+[WinUSBDevice.NTx86]
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_9008
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_9006
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_900E
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_901D
+%DeviceDesc%=WinUSB_Install, USB\VID_0E8D&PID_0003
+%DeviceDesc%=WinUSB_Install, USB\VID_0E8D&PID_2000
+%DeviceDesc%=WinUSB_Install, USB\VID_04E8&PID_0001
+%DeviceDesc%=WinUSB_Install, USB\VID_04E8&PID_0002
+%DeviceDesc%=WinUSB_Install, USB\VID_18D1&PID_4EE1
+%DeviceDesc%=WinUSB_Install, USB\VID_18D1&PID_4EE2
+%DeviceDesc%=WinUSB_Install, USB\VID_12D1&PID_1030
+%DeviceDesc%=WinUSB_Install, USB\VID_2B4C&PID_0001
+%DeviceDesc%=WinUSB_Install, USB\VID_2717&PID_0001
+%DeviceDesc%=WinUSB_Install, USB\VID_2C86&PID_0001
+
+[WinUSBDevice.NTamd64]
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_9008
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_9006
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_900E
+%DeviceDesc%=WinUSB_Install, USB\VID_05C6&PID_901D
+%DeviceDesc%=WinUSB_Install, USB\VID_0E8D&PID_0003
+%DeviceDesc%=WinUSB_Install, USB\VID_0E8D&PID_2000
+%DeviceDesc%=WinUSB_Install, USB\VID_04E8&PID_0001
+%DeviceDesc%=WinUSB_Install, USB\VID_04E8&PID_0002
+%DeviceDesc%=WinUSB_Install, USB\VID_18D1&PID_4EE1
+%DeviceDesc%=WinUSB_Install, USB\VID_18D1&PID_4EE2
+%DeviceDesc%=WinUSB_Install, USB\VID_12D1&PID_1030
+%DeviceDesc%=WinUSB_Install, USB\VID_2B4C&PID_0001
+%DeviceDesc%=WinUSB_Install, USB\VID_2717&PID_0001
+%DeviceDesc%=WinUSB_Install, USB\VID_2C86&PID_0001
+
+[WinUSB_Install]
+Include=winusb.inf
+Needs=WINUSB.NT
+
+[WinUSB_Install.Services]
+Include=winusb.inf
+Needs=WINUSB.NT.Services
+
+[WinUSB_Install.HW]
+Include=winusb.inf
+Needs=WINUSB.NT.HW
+
+[Strings]
+ProviderName="Microsoft Corporation"
+DeviceDesc="WinUSB Device (Generic USB)"

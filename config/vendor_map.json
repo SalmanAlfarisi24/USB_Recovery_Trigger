@@ -1,0 +1,112 @@
+{
+  "05C6": {
+    "chipset": "Qualcomm",
+    "trigger": "edl_reset",
+    "description": "Qualcomm HS-USB QDLoader / Diagnostic mode"
+  },
+  "0E8D": {
+    "chipset": "MediaTek",
+    "trigger": "mtk_serial_reset",
+    "description": "MediaTek USB VCOM / Preloader mode"
+  },
+  "04E8": {
+    "chipset": "Samsung",
+    "trigger": "fastboot_reboot",
+    "description": "Samsung Android / Download mode"
+  },
+  "18D1": {
+    "chipset": "Google",
+    "trigger": "fastboot_reboot",
+    "description": "Google Nexus/Pixel (Fastboot/ADB)"
+  },
+  "12D1": {
+    "chipset": "Huawei",
+    "trigger": "adb_reboot",
+    "description": "Huawei HiSilicon (ADB mode)"
+  },
+  "2B4C": {
+    "chipset": "Xiaomi",
+    "trigger": "edl_reset",
+    "description": "Xiaomi Qualcomm EDL"
+  },
+  "22B8": {
+    "chipset": "Motorola",
+    "trigger": "fastboot_reboot",
+    "description": "Motorola Fastboot"
+  },
+  "0BB4": {
+    "chipset": "HTC",
+    "trigger": "fastboot_reboot",
+    "description": "HTC Fastboot"
+  },
+  "10A9": {
+    "chipset": "Apple",
+    "trigger": "none",
+    "description": "Apple devices (not supported for reboot trigger)"
+  },
+  "2717": {
+    "chipset": "Xiaomi",
+    "trigger": "fastboot_reboot",
+    "description": "Xiaomi Fastboot"
+  },
+  "2C86": {
+    "chipset": "OnePlus",
+    "trigger": "fastboot_reboot",
+    "description": "OnePlus Fastboot"
+  },
+  "1EBF": {
+    "chipset": "Sony",
+    "trigger": "fastboot_reboot",
+    "description": "Sony Fastboot"
+  },
+  "0489": {
+    "chipset": "Foxconn",
+    "trigger": "adb_reboot",
+    "description": "Foxconn ADB (some Sharp/Infinix)"
+  },
+  "091E": {
+    "chipset": "Gionee",
+    "trigger": "adb_reboot",
+    "description": "Gionee ADB"
+  },
+  "1949": {
+    "chipset": "Google",
+    "trigger": "fastboot_reboot",
+    "description": "Google Pixel (Fastboot/EDL via USB)"
+  },
+  "2D95": {
+    "chipset": "Realme",
+    "trigger": "fastboot_reboot",
+    "description": "Realme Fastboot"
+  },
+  "3318": {
+    "chipset": "Oppo",
+    "trigger": "fastboot_reboot",
+    "description": "Oppo Fastboot (MTK or QCOM)"
+  },
+  "25D6": {
+    "chipset": "Vivo",
+    "trigger": "fastboot_reboot",
+    "description": "Vivo Fastboot"
+  },
+  "2CEE": {
+    "chipset": "Asus",
+    "trigger": "fastboot_reboot",
+    "description": "Asus Zenfone Fastboot"
+  },
+  "1A61": {
+    "chipset": "Lenovo",
+    "trigger": "fastboot_reboot",
+    "description": "Lenovo Fastboot"
+  },
+  "413C": {
+    "chipset": "Dell",
+    "trigger": "none",
+    "description": "Dell (not phone)"
+  },
+  "05AC": {
+    "chipset": "Apple",
+    "trigger": "none",
+    "description": "Apple iPhone (DFU mode, not supported)"
+  }
+}
